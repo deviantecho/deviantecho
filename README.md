@@ -22,6 +22,10 @@ I like work where the model is only part of the answer. The rest is retrieval qu
 
 [![Repo](https://img.shields.io/badge/Repo-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deviantecho/querylens) [![Live demo](https://img.shields.io/badge/Live_demo-C084FC?style=for-the-badge)](https://querylens-deviantecho.onrender.com)
 
+**Finch** - Agentic personal finance app with read-only tools to investigate spending, check recurring bills, and preview budget changes. Median review latency fell 58% and mean inference cost fell 65% across 7 matched Gemini trials.
+
+[![Repo](https://img.shields.io/badge/Repo-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deviantecho/finch) [![Live demo](https://img.shields.io/badge/Live_demo-C084FC?style=for-the-badge)](https://finch-deviantecho.onrender.com)
+
 **Adhyayan** - RAG study companion for NCERT Class 10 Science and Mathematics. 28 chapters, 785 chunks in FAISS, citations on every answer, streaming answers with Gemini 2.5 Flash.
 
 [![Repo](https://img.shields.io/badge/Repo-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deviantecho/adhyayan) [![Live demo](https://img.shields.io/badge/Live_demo-C084FC?style=for-the-badge)](https://adhyayan-deviantecho.vercel.app/)

@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=620&lines=B.Tech+CSE+%40+Shiv+Nadar+University;RAG+%2B+text-to-SQL+systems;Python+%C2%B7+FastAPI+%C2%B7+Qdrant;building+in+public" alt="Typing animation" />
 
-B.Tech CSE student at Shiv Nadar University, Delhi NCR, building practical AI systems: retrieval, text-to-SQL, and the backends around them.
+Third-year (2024-2028) B.Tech CSE student at Shiv Nadar University, Delhi NCR, building practical AI systems: retrieval, text-to-SQL, and the backends around them.
 
 I like work where the model is only part of the answer. The rest is retrieval quality, evaluation, latency, and honest measurement.
 

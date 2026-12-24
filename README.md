@@ -18,7 +18,7 @@ I like work where the model is only part of the answer. The rest is retrieval qu
 
 ### What I'm working on
 
-**QueryLens** - Local AI analytics workbench. Natural language questions become reviewed SQL over a declarative business model, with a trained intent classifier, local Qwen generation, and execution-based evaluation. 97 tests across 9 regression suites.
+**QueryLens** - Local AI analytics workbench. Natural language questions become reviewed SQL over a declarative business model, with a trained intent classifier, local Qwen generation, and execution-based evaluation. 119 automated tests and a reproducible 210-case evaluation.
 
 [![Repo](https://img.shields.io/badge/Repo-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deviantecho/querylens) [![Live demo](https://img.shields.io/badge/Live_demo-C084FC?style=for-the-badge)](https://querylens-deviantecho.onrender.com)
 
@@ -70,7 +70,7 @@ I like work where the model is only part of the answer. The rest is retrieval qu
 
 **Software Development and AI Intern, Delta IT Network, Gurgaon (Jun-Jul 2026)**
 
-RAG retrieval work with Qdrant and FastAPI. Top-5 retrieval precision up about 28%, API latency under 65ms, and LLM calls down about 22% in staging through a PII firewall.
+RAG retrieval work with Qdrant and FastAPI, including a PII firewall in front of the LLM calls and self-hosted models with Ollama and vLLM.
 
 ### Certifications
 
